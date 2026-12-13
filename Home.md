@@ -1,6 +1,8 @@
 [Welcome to the go-bees wiki!
 ](https://github.com/barionleg/go-bees/wiki/Home/)
 
+https://github.com/barionleg/go-bees/releases/tag/v1.2
+
 lokalt: G:\Clones_github\gobees
 
 https://play.google.com/store/apps/details?id=com.davidmiguel.gobees
